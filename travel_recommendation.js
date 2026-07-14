@@ -20,6 +20,10 @@ else if(keyword==="country"||keyword==="countries"){
     });
     displayresults(allcities);
 }
+else{
+    results=document.getElementById("results");
+    results.innerHTML="Invalid search. Try searching beaches, temples and countries.";
+}
 })
 .catch(error=>{console.log(error);});
 };
@@ -28,7 +32,6 @@ else if(keyword==="country"||keyword==="countries"){
 
 function displayresults(recommendations){
     results=document.getElementById("results");
-    results.innerHTML="";
     recommendations.forEach(item=>{
         card=document.createElement("div");
         card.classList.add("card");
@@ -53,5 +56,4 @@ function clearr(){
     document.getElementById("searchi").value="";
     results=document.getElementById("results");
     results.innerHTML="";
-    results.style.display="none";
 }

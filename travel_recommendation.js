@@ -32,6 +32,7 @@ else{
 
 function displayresults(recommendations){
     results=document.getElementById("results");
+    results.innerHTML="";
     recommendations.forEach(item=>{
         card=document.createElement("div");
         card.classList.add("card");

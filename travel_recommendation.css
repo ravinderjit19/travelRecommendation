@@ -169,7 +169,7 @@ form button:hover{
     top:140px;
     left:180px;
     display:grid;
-    grid-template-columns: repeat(2,350px);
+    grid-template-columns: repeat(3,350px);
     gap:30px;
     z-index:100;
 }
